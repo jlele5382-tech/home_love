@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="icon" href="images/cat-paw.png" type="image/png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact - Loving Homes</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+background:#0b2a5b;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+/* SECTION */
+
+.hero{
+text-align:center;
+padding:40px;
+}
+
+/* FORM */
+
+form{
+max-width:500px;
+margin:auto;
+text-align:left;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0b2a5b;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#081c3a;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Loving Homes</h1>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="facilities.html">Facilities</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<br><br>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<br><br>
+
+<label>Phone</label>
+<input type="tel" placeholder="Enter your phone number">
+
+<br><br>
+
+<label>Your Message</label>
+<textarea rows="5" placeholder="Write your message here"></textarea>
+
+<br><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>© 2025 Loving Homes</p>
+
+</footer>
+<audio id="dogSound">
+  <source src="sounds/dog-bark.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("load", function() {
+  const sound = document.getElementById("dogSound");
+  if(sound){
+    sound.play().catch(() => {
+      console.log("Autoplay blocked, user interaction needed first.");
+    });
+  }
+});
+</script>
+</body>
+</html>

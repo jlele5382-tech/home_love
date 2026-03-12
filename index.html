@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Homes</title>
+
+<!-- Favicon -->
+<link rel="icon" href="images/cat-paw.png" type="image/png">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f4f4;
+}
+
+header{
+  background:#0b2a5b;
+  color:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+}
+
+.nav-links a:hover{
+  color:#ffd700;
+}
+
+.hero{
+  text-align:center;
+  padding:40px;
+}
+
+.gallery{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+  padding:40px;
+}
+
+.image-box{
+  width:250px;
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+.image-box img{
+  width:100%;
+  border-radius:10px;
+}
+
+.extra-photos{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+  padding:40px;
+}
+
+.extra-photos img{
+  width:250px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.video-section{
+  text-align:center;
+  padding:40px;
+}
+
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+button.reader-btn{
+  margin-left:10px;
+  padding:5px 10px;
+  font-size:14px;
+  cursor:pointer;
+  border-radius:5px;
+  border:none;
+  background:#0b2a5b;
+  color:white;
+}
+
+button.reader-btn:hover{
+  background:#081c3a;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Loving Homes</h1>
+<nav>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="facilities.html">Facilities</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+<h2 id="heroTitle">Luxury Care for Your Pets
+  <button class="reader-btn" onclick="readText('heroTitle')">🔊</button>
+</h2>
+<p id="heroText">
+Welcome to Loving Homes, a premium hotel for dogs and cats. We provide a safe and comfortable place for your pets.
+  <button class="reader-btn" onclick="readText('heroText')">🔊</button>
+</p>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="video-section">
+<h2>Pet Hotel Video <button class="reader-btn" onclick="readTextVideo()">🔊</button></h2>
+<video width="600" controls>
+  <source src="images/pet-hotel-video.mp4" type="video/mp4">
+</video>
+</section>
+
+<!-- GALLERY SECTION -->
+<section>
+<h2 style="text-align:center;">Our Lovely Pets</h2>
+<div class="gallery">
+<div class="image-box">
+<img src="images/cat-and-dog.jpg" alt="cat and dog">
+<p>Dogs and cats stay together safely.</p>
+</div>
+<div class="image-box">
+<img src="images/cat.jpg" alt="cat">
+<p>Comfortable resting area for cats.</p>
+</div>
+<div class="image-box">
+<img src="images/catdog.jpg" alt="cat dog">
+<p>Pets can play and socialize.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 style="text-align:center;">More Photos</h2>
+<div class="extra-photos">
+<img src="images/dog-and-cat.jpg" alt="dog and cat">
+<img src="images/dog.jpg" alt="dog">
+<img src="images/dog-playground.jpg" alt="playground">
+<img src="images/pet-care-room.jpg" alt="care room">
+</div>
+</section>
+
+<footer>
+<p>© 2025 Loving Homes</p>
+</footer>
+
+<!-- DOG SOUND -->
+<audio id="dogSound">
+  <source src="sounds/dog-bark.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// تشغيل صوت الكلب عند فتح الصفحة
+window.addEventListener("load", function() {
+  const sound = document.getElementById("dogSound");
+  if(sound){
+    sound.play().catch(()=>console.log("Autoplay blocked"));
+  }
+});
+
+// قارئ النصوص
+function readText(elementId){
+  const text = document.getElementById(elementId).innerText;
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'en-US'; // لغة الإنجليزية
+  window.speechSynthesis.speak(utterance);
+}
+
+// قارئ للنص الخاص بالفيديو
+function readTextVideo(){
+  const text = "This is a video showing our premium pet hotel and services.";
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'en-US';
+  window.speechSynthesis.speak(utterance);
+}
+</script>
+
+</body>
+</html>

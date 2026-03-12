@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="icon" href="images/cat-paw.png" type="image/png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Facilities - Loving Homes</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+header{
+background:#0b2a5b;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.image-box{
+width:250px;
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+text-align:center;
+}
+
+.image-box img{
+width:100%;
+border-radius:10px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Loving Homes</h1>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="facilities.html">Facilities</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<section class="gallery">
+
+<div class="image-box">
+
+<img src="images/dog-playground.jpg">
+
+<p>Outdoor playground for pets</p>
+
+</div>
+
+
+<div class="image-box">
+
+<img src="images/pet-care-room.jpg">
+
+<p>Comfortable care rooms</p>
+
+</div>
+
+
+<div class="image-box">
+
+<img src="images/dog.jpg">
+
+<p>Relaxing areas for pets</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2025 Loving Homes</p>
+
+</footer>
+<audio id="dogSound">
+  <source src="sounds/dog-bark.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("load", function() {
+  const sound = document.getElementById("dogSound");
+  if(sound){
+    sound.play().catch(() => {
+      console.log("Autoplay blocked, user interaction needed first.");
+    });
+  }
+});
+</script>
+</body>
+</html>
